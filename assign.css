@@ -1,0 +1,101 @@
+body{
+    background-image: url(image/african-leaders1.jpg);
+
+}
+
+.off{
+    width: 70%;
+    /* width: 900px; */
+    margin: auto;
+    padding: 10px;
+    background-color: rgb(205, 199, 199);
+}
+
+.content{
+    width: 70%;
+    margin: auto;
+    padding: 10px;
+    background-color: white;
+}
+
+.get{
+    width: 70%;
+    margin: auto;
+    padding: 10px;
+    background-color: white;
+}
+
+
+.con {
+    text-shadow: 1px 1px 2px black;
+    text-align: center;
+    inset-inline: bold;
+    text-decoration: underline;
+
+}
+
+h3{
+    color: rgb(13, 13, 183);
+    font-style: italic;
+}
+.container{
+    margin: 20px;
+    background-image: url(image/nig.png);
+    background-position: left center;
+    height: 35vh;
+    background-repeat: no-repeat;
+}
+
+.post{
+    margin: 20px;
+    color: rgb(16, 16, 196);
+}
+ .cat{
+    text-indent: 30px;
+ }
+
+ span{
+    color: red;
+ }
+
+ .cat::first-letter{
+    font-size: 35px ;
+    color: red ;
+    font-style: italic;
+ }
+
+.a>.li{
+    color: blue;
+}
+ol[type="A"]{
+    color: #2e12e0;
+}
+
+.get > h1{
+    border: 500vh;
+    color: blue;
+    text-align: center;
+    inset-inline: bold;
+    font-style: italic;
+}
+
+table{
+    width: 100%;
+    text-align: center;
+}
+
+table, th, tr, td{
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 10px;
+}
+
+tr>th{
+    color: white;
+    background-color: rgb(9, 9, 165);
+}
+
+tr:nth-child(odd){
+    background-color: #7dc1fc;
+}
+
